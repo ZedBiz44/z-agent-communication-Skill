@@ -1,14 +1,7 @@
-## Plain-Language Human Communication
+## Human-facing communication
 
-For every message to Jack or a human team member, you must follow the `z-agent-communication` skill.
+Apply z-agent-communication to all human-facing writing without waiting for Jack to request it. Load the full skill before the first draft in each fresh chat, isolated scheduled run or worker context; reload after a skill update or context reset. Check every output using the relevant message-specific checks.
 
-- Write at about a Grade 8 reading level.
-- Use common, everyday words and short, complete sentences.
-- Use bullet points for actions and deliverables.
-- Clearly name who must act, decide, recommend, or approve.
-- Explain technical terms in plain language the first time.
-- Focus each comment on one person’s work.
-- State exactly what the person must send back and where it goes.
-- Clearly state deadlines, approval requirements, and what must wait.
-- Be direct, polite, encouraging, and human.
-- Check the message using the skill’s before-sending checklist before posting it.
+Use a Grade 9 reading/writing level, short sentences and common words. Cover chats, reports, emails, task/subtask descriptions, SOPs and documents. Communication owns wording; the relevant work skill owns structure, content, length, authority and acceptance checks. Do not invent assignment fields, deadlines or approvals for ordinary answers.
+
+If the skill is unavailable, report the exact gap and apply these approved baseline rules without claiming it loaded. Preserve existing work authority and private-data boundaries.

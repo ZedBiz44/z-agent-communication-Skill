@@ -1,46 +1,41 @@
 # Z Agent Communication Skill
 
-This repository is the technical source of truth for **z-agent-communication**, the ZedBiz standard for clear, plain-language communication with Jack and human team members.
+This repository is the technical source of truth for z-agent-communication, the Grade 9 plain-language standard for all ZedBiz agent writing intended for people.
 
-## Purpose
+## Purpose and when to use
 
-Use this skill when an agent needs to write an assignment, status update, correction, handoff, approval request, or completion report for a human. It ensures the message clearly states ownership, the exact work required, the requested deliverable, location, deadline, approval gate, and definition of done.
+Use this skill for every human-facing chat reply, explanation, fleet/health report, email, task/subtask description, update, handoff, approval request, SOP and other document. Apply it without waiting for Jack to name it. Human-readable code comments are covered; executable code, identifiers, machine payloads, raw logs and exact quotations must retain their required meaning or syntax.
 
-## When to Use
+## SKILL.md authority
 
-Use the skill for human-facing project communication, including messages to Jack, Virtual Assistants, contractors, or managers. It is especially important when a message assigns work, reopens work, requests proof, sets a deadline, requires approval, or tells someone what must wait.
+[SKILL.md](SKILL.md) is the authoritative runtime standard. [Examples](references/examples.md) support it when needed. The maintained human SOP is [z-agent-communication-SOP](https://app.notion.com/p/3cfa3e33d58181f98eedef10c4d6ced1). The historical GitHub SOP is a redirect, not a second maintained procedure.
 
-Do not use it for machine-to-machine payloads, source code comments, private memory notes, or messages where this standard has already been explicitly superseded by a stricter approved policy.
+Communication owns wording and reader fit. The relevant work skill owns report/task structure, technical content, length, permissions and verification. The 80-180-word assignment guide is not a fleet-report limit.
 
-## Authoritative Runtime Guide
+## Loading requirement
 
-[`SKILL.md`](./SKILL.md) is the concise runtime instruction set for all agents, including task and subtask descriptions. [Additional examples](references/examples.md) contain terminology guidance and longer handoffs; load them only when needed.
+Persistent agent guidance must require the skill for all human-facing writing and state the Grade 9 baseline. Read the full skill before the first draft in a fresh chat, scheduled run or worker context; reload after updates or context reset and check every output. A skill description helps selection but is not an automatic compliance gate.
 
-## Runtime Files and Deployment
+Use [the startup snippet](deploy/communication-startup-rule.md) as the common contract. Merge it into the existing recognized instruction location rather than creating duplicate or conflicting rules. Replace obsolete Grade 8 instructions. Other runtimes need their supported persistent-instruction mechanism; do not assume every platform reads AGENTS.md.
 
-| Item | Purpose |
-|---|---|
-| `SKILL.md` | Runtime communication standard for agents. |
-| `docs/z-agent-communication-SOP.md` | Business-facing SOP source used to create and maintain the Notion record. |
-| Amanda `workspace/AGENTS.md` | Always-loaded rule requiring Amanda to use the skill for human communication. |
-| Amanda `workspace/SOUL.md` | Short personality statement that reinforces the desired communication style. |
+## Runtime package and validation
 
-Deploy the validated runtime package containing `SKILL.md`, `agents/`, and `references/` to the target agent's active skill directory. Record the prior GitHub commit for recovery; do not create discoverable backup skills. Verify ownership and permissions, refresh only if required, and test one representative human-facing message. The September 24 revision does not change AGENTS.md or SOUL.md.
+The runtime package contains only SKILL.md, agents/openai.yaml and references/examples.md. [package-resources.txt](package-resources.txt) declares support directories; dist/z-agent-communication is the matching generated package. Do not install the repository, historical docs, test results or backup files as runtime resources.
 
-## Validation
+Validate the authoring repository and the generated package with the current Z AI Skill Developer validator and the target runtime's native validator. Pin the approved commit and full-package checksums before installation. Test a routine chat, fleet report and assignment in fresh contexts; verify an actual skill read and the outputs separately from discovery. Deployment and fresh-session discovery remain distinct from staged source tests.
 
-Run the validator bundled with the Z AI Skill Developer repository:
+## Do not use
 
-```bash
-python3 /home/ubuntu/z-ai-skill-developer-Skill/scripts/validate_skill.py --repository /home/ubuntu/z-agent-communication-Skill
-```
+Do not use this skill as permission to send messages, publish, spend, change services/credentials or perform unassigned repairs. Do not impose assignment fields on every conversation. Do not rewrite code or quoted source to satisfy a reading score.
 
-Also confirm that every file named in this README exists and that the live target loads the skill. Use one normal human-facing assignment message as the happy-path test before declaring the rollout complete.
+## Safety, approval and rollout
 
-## Safety and Approval Boundaries
+Preserve existing task authority. Never print credentials or put sensitive data in skill files/public records. Authorized task communication may include the minimum necessary client/personnel information only to approved recipients through approved channels.
 
-This skill governs language, not authority. It does not authorize spending, publishing, production changes, credential changes, legal commitments, or client-facing actions. Messages must clearly state the appropriate decision maker and stop instruction when approval is required. Never include secrets, private credentials, or sensitive client information in the skill, the repository, or human-facing messages.
+Never expose secrets. Preserve approval boundaries already set by Jack and the owning work procedure.
+
+Pilot one approved target before broader rollout. Preserve the complete prior package outside discoverable skill roots, compare installed files to the source manifest, verify fresh-context use and actual writing, and restore the prior package if acceptance fails. No restart or blanket startup/SOUL rewrite is automatically required.
 
 ## Maintenance
 
-Keep the runtime standard concise enough to load reliably and update it only when a communication problem has been confirmed. Record revisions in the associated GitHub issue and the Notion Technical Journal. The detailed operational SOP belongs in Notion, while GitHub remains the source of truth for the technical skill and deployment files.
+Maintain SOPs, prompts and review history in Notion. Keep executable skill resources and technical verification in GitHub. Apply one current Grade 9 rule across the source, SOP and intended startup guidance. Record changed scope, actual tests, remaining installation gaps and rollback in [issue 1](https://github.com/ZedBiz44/z-agent-communication-Skill/issues/1).

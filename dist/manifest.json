@@ -1,0 +1,10 @@
+{
+  "skill": "z-agent-communication",
+  "version": "2026-12-03-candidate",
+  "runtimePackage": "dist/z-agent-communication",
+  "files": {
+    "SKILL.md": "7a580b634c7d571642a92bfd03d1c1ac044fb30f474b4f8704bac65edc83d557",
+    "agents/openai.yaml": "eef22758823a22f961ffe3275eb47010c03dbf001e98a87f0560c4a7483eddad",
+    "references/examples.md": "481e87ed84969ab7fe0bab2edd5de517439e3236f70d8d51d70632a90aa18226"
+  }
+}
