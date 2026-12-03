@@ -24,7 +24,7 @@ Use these clearer alternatives when they fit the situation:
 | route map | approved list of pages and links |
 | routes | separate pages or customer paths |
 | endpoint | explain its actual role; an API address is not necessarily a web page |
-| CTA | button or link |
+| CTA | requested customer action, such as calling, booking or clicking; not always a button |
 | evidence | proof, followed by the exact proof required |
 | error evidence | screenshot or copy of the error |
 | evidence pack | proof pack containing screenshots, links, and files |
@@ -32,7 +32,7 @@ Use these clearer alternatives when they fit the situation:
 | deduplication | removing duplicates |
 | root domain | main website address |
 | subdomain | extra web address, such as offers.example.com |
-| GHL | GoHighLevel, the website and funnel tool |
+| GHL | GoHighLevel, the CRM/marketing platform |
 | DNS record | a setting that connects a web address to a website or tool |
 | fake-contact path | fake person or fake contact process |
 | reviewable | ready for Jack or the assigned reviewer to check |
@@ -120,3 +120,35 @@ After Jack approves the new address:
 
 Do not publish the website yet.
 ```
+
+## Routine chat answer, not an assignment
+
+Question: "Is the old procedure file gone?"
+
+> No. Its useful instructions are now in the skill source, but Victor's current startup rules still refer to the file. We will remove it after the replacement skills work and those references are switched.
+
+Do not add a made-up owner, deadline, deliverable or approval request to this answer.
+
+## Fleet report, with uncertainty kept visible
+
+Synthetic test facts: 17 complete reports; Ruby and Roy have dependency warnings; Linux applicability is unverified; no packages changed; Victor owns the assessment.
+
+> All 17 reports were collected. Ruby and Roy can still work, but their software checks flagged packages that need investigation. The warning counts do not prove an attack or tell us whether the affected code can run on these Linux installations.
+>
+> No packages were changed. Victor will check each package and its attack conditions, then recommend an update or explain why a warning does not apply. The assessment is not complete, so this is not an all-clear.
+
+Do not invent a fixed version, confirmed exposure, compromise, approval request or completed investigation.
+
+## Accurate terms
+
+- A subtask is a smaller task within a main task; it need not happen later.
+- An API endpoint is a particular interface address/operation, not necessarily a web page.
+- A call to action is the action wanted from the reader, such as calling, booking or clicking; it need not be a button or link.
+- GoHighLevel is a CRM/marketing platform, not just a website or funnel tool.
+- Evidence can support a finding without proving every conclusion. Explain what was checked and what the result establishes.
+
+## Private information and exact source material
+
+Include only the client details an authorized recipient needs for the assigned work, using the approved private channel. Never include passwords, tokens or private keys. Do not put private client content in a public example or issue.
+
+A faithful-transfer request preserves the supplied wording, examples and bullets. Grade 9 guidance does not authorize changing a source quote or approved text.
