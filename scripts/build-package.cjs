@@ -4,9 +4,9 @@ const files=['SKILL.md','agents/openai.yaml','references/examples.md'];
 const dest=path.join(root,'dist','z-agent-communication');
 const hashes={};
 for(const file of files){
- const src=path.join(root,file),out=path.join(dest,file),data=fs.readFileSync(src);
+ const src=path.join(root,file),out=path.join(dest,file),data=Buffer.from(fs.readFileSync(src,'utf8').replace(/\r\n/g,'\n'));fs.writeFileSync(src,data);
  if(data.toString('utf8').includes('\u2014'))throw Error('Em dash in runtime resource: '+file);
- fs.mkdirSync(path.dirname(out),{recursive:true});fs.copyFileSync(src,out);
+ fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,data);
  const actual=fs.readFileSync(out);
  if(!data.equals(actual))throw Error('Package mismatch: '+file);
  hashes[file]=crypto.createHash('sha256').update(actual).digest('hex');
