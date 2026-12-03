@@ -53,6 +53,7 @@ Use these fields when the message actually assigns work, with real names and sou
 - Return and destination: identify the file, link, screenshot or result required and the exact supplied folder, document or task where it belongs. Links support these instructions; they do not replace the action and output.
 - Finish check: describe the observable result and any genuinely required review. Explain main-task completion only when relevant.
 - Timing and decisions: state actual deadlines, waits and decision owners when they exist. Do not invent them or ask again for already-authorized work.
+- Preserve the supplied worker, named reviewer, required outputs and destination. Never replace a named approver with yourself, omit required return links, or invent placeholder URLs. When only a source/folder label is supplied, refer to that label rather than fabricating a link.
 - Focus an assignment comment on one person's work. Mention others when their input or decision affects it; keep unrelated assignments separate. A project brief may identify several roles.
 
 ## Corrections, approvals and safe communication
